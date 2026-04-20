@@ -1,0 +1,40 @@
+{
+  "os":  "Linux-6.14.0-35-generic-x86_64-with-glibc2.39",
+  "python":  "CPython 3.12.12",
+  "startedAt":  "2025-12-19T03:22:03.771178Z",
+  "program":  "/home/vancan/Thesis/DistillKit/distil_fullft_unsloth.py",
+  "codePath":  "distil_fullft_unsloth.py",
+  "codePathLocal":  "distil_fullft_unsloth.py",
+  "git":  {
+    "remote":  "https://github.com/arcee-ai/DistillKit.git",
+    "commit":  "56f319d45b5b8ed6df458841efe01d7abed018dc"
+  },
+  "email":  "vancan0203@gmail.com",
+  "root":  "/home/vancan/Thesis/DistillKit",
+  "host":  "sotatek-Z790-D-DDR4",
+  "executable":  "/home/vancan/anaconda3/envs/distill/bin/python",
+  "cpu_count":  16,
+  "cpu_count_logical":  24,
+  "gpu":  "NVIDIA GeForce RTX 4090",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "1966736678912",
+      "used":  "476242735104"
+    }
+  },
+  "memory":  {
+    "total":  "134828777472"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA GeForce RTX 4090",
+      "memoryTotal":  "25757220864",
+      "cudaCores":  16384,
+      "architecture":  "Ada",
+      "uuid":  "GPU-9d59f4b8-14c6-4310-d5b7-0206486b095c"
+    }
+  ],
+  "cudaVersion":  "12.8",
+  "writerId":  "b9epb2yrfni7ybjtt0b20uvystg18d4i"
+}

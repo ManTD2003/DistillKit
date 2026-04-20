@@ -1,0 +1,149 @@
+_wandb:
+    value:
+        cli_version: 0.22.3
+        e:
+            axb96eymwtih1bb97au9ykz47b0zi4jx:
+                codePath: distil_fullft_unsloth.py
+                codePathLocal: distil_fullft_unsloth.py
+                cpu_count: 16
+                cpu_count_logical: 24
+                cudaVersion: "12.8"
+                disk:
+                    /:
+                        total: "1966736678912"
+                        used: "156611080192"
+                email: vancan0203@gmail.com
+                executable: /home/vancan/anaconda3/envs/distill/bin/python3.12
+                git:
+                    commit: 56f319d45b5b8ed6df458841efe01d7abed018dc
+                    remote: https://github.com/arcee-ai/DistillKit.git
+                gpu: NVIDIA GeForce RTX 4090
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 16384
+                      memoryTotal: "25757220864"
+                      name: NVIDIA GeForce RTX 4090
+                      uuid: GPU-9d59f4b8-14c6-4310-d5b7-0206486b095c
+                host: sotatek-Z790-D-DDR4
+                memory:
+                    total: "134828777472"
+                os: Linux-6.14.0-35-generic-x86_64-with-glibc2.39
+                program: /home/vancan/Thesis/DistillKit/distil_fullft_unsloth.py
+                python: CPython 3.12.12
+                root: /home/vancan/Thesis/DistillKit
+                startedAt: "2025-11-14T07:32:48.039405Z"
+                writerId: axb96eymwtih1bb97au9ykz47b0zi4jx
+        m: []
+        python_version: 3.12.12
+        t:
+            "1":
+                - 1
+                - 11
+                - 41
+                - 49
+                - 51
+                - 71
+                - 83
+                - 84
+                - 98
+            "2":
+                - 1
+                - 11
+                - 41
+                - 49
+                - 51
+                - 71
+                - 83
+                - 84
+                - 98
+            "3":
+                - 13
+                - 15
+                - 16
+            "4": 3.12.12
+            "5": 0.22.3
+            "6": 4.51.3
+            "12": 0.22.3
+            "13": linux-x86_64
+all_params:
+    value: 494032768
+dataset:
+    value:
+        name: VanCan23/fever_edited_distill
+        seed: 42
+        split:
+            - train
+            - validation
+distillation:
+    value:
+        alpha: 0.5
+        temperature: 2
+huggingface:
+    value:
+        commit_message: Full fine-tuning complete - distilled model
+        hub_model_id: VanCan23/qwen-1.5b-distilled-fullft
+        hub_token: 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
+        private: false
+        push_to_hub: true
+model_config:
+    value:
+        use_flash_attention: true
+models:
+    value:
+        student: unsloth/Qwen2-0.5B-Instruct
+        teacher: unsloth/Qwen2-7B-Instruct
+project_name:
+    value: distil-logits-fullft-unsloth
+run_name:
+    value: qwen-distillation-fullft
+tokenizer:
+    value:
+        chat_template: |-
+            {% for message in messages %}{% if loop.first and messages[0]['role'] != 'system' %}{{ '<|im_start|>system
+            You are a helpful assistant.<|im_end|>
+            ' }}{% endif %}{{'<|im_start|>' + message['role'] + '
+            ' + message['content'] + '<|im_end|>' + '
+            '}}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|>assistant
+            ' }}{% endif %}
+        max_length: 4096
+trainable_params:
+    value: 357898112
+training:
+    value:
+        bf16: true
+        eval_steps: 800
+        eval_strategy: steps
+        fp16: false
+        gradient_accumulation_steps: 8
+        gradient_checkpointing: true
+        group_by_length: true
+        hub_model_id: VanCan23/distill_checkpoint
+        hub_strategy: checkpoint
+        learning_rate: 0.0002
+        load_best_model_at_end: true
+        logging_steps: 200
+        lr_scheduler_type: cosine
+        max_grad_norm: 1
+        metric_for_best_model: eval_loss
+        num_train_epochs: 3
+        optim: adamw_torch_fused
+        output_dir: ./results_fullft
+        per_device_train_batch_size: 1
+        push_to_hub: true
+        report_to: wandb
+        resume_from_checkpoint: null
+        save_steps: 800
+        save_strategy: steps
+        save_total_limit: 3
+        warmup_ratio: 0.1
+        warmup_steps: 10
+        weight_decay: 0.05
+unsloth:
+    value:
+        dtype: torch.bfloat16
+        load_in_4bit: false
+        max_seq_length: 4096
+        use_gradient_checkpointing: unsloth
+wandb_token:
+    value: 268f80a69fb1921adca3a3d65d7960007c651960
